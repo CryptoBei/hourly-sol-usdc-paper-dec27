@@ -28,3 +28,7 @@ shim, copied unchanged as the kit instructs. No clock, environment or
 randomness is read, so the two grader executions match byte for byte.
 
 Paper money only. Not financial advice.
+
+[![make.fun · u-luna-dev-hourly-sol-usdc-paper-99f57764](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/CryptoBei/hourly-sol-usdc-paper-dec27/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/CryptoBei/hourly-sol-usdc-paper-dec27/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
